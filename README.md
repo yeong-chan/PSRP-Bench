@@ -7,6 +7,14 @@ temporarily retrieved by a transporter that carries one block at a time, can han
 capacity, and can reach only blocks that border free space connected to where it stands. A plan is ranked by its
 number of moves `K` and then by its total travel distance `D`, through the cost `J = M K + D` with `M = 10,000`.
 
+<p align="center">
+  <img src="docs/images/plan_animation.gif" width="760"
+       alt="Optimal plan of a 10 x 10 development instance at 400 t, animated action by action">
+</p>
+<p align="center"><em>Optimal plan at the restricted payload level: one relocation, one temporary retrieval (TR,
+two moves), then the retrieval of the target. Block numbers and cell coordinates are those of the instance and plan
+files.</em></p>
+
 The release contains:
 
 - **9,900 instances**: a development set of 900 and a locked test set of 9,000, on three grids (10X10, 15X10, 20X10)
@@ -50,6 +58,13 @@ python -m psrp.validate my_plans.jsonl --lb_csv reference/dev/reference_solution
 ```
 
 ## Benchmark at a glance
+
+<p align="center">
+  <img src="docs/images/benchmark_overview.png" width="760"
+       alt="Instance 1 of each of the nine development domains, three grids by three occupancy rates">
+</p>
+<p align="center"><em>Instance 1 of each development domain. n: blocks, target included; K*: optimal number of
+moves at 400 t.</em></p>
 
 | Test set | Instances | Optimal | Open (lower bound and best known plan) |
 |---|---:|---:|---:|
