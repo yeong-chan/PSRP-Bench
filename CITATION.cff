@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use PSRP-Bench, please cite the article below and give the version tag and commit you used."
+title: "PSRP-Bench: a benchmark dataset for the planar storage retrieval problem in shipyard stockyards"
+type: software
+authors:
+  - family-names: Han
+    given-names: Yeongchan
+    affiliation: "Department of Naval Architecture and Ocean Engineering, Seoul National University"
+repository-code: "https://github.com/yeong-chan/PSRP-Bench"
+license:
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
+keywords:
+  - benchmark
+  - block retrieval
+  - shipyard stockyard
+  - A* search
+preferred-citation:
+  type: article
+  title: "A benchmark dataset with certified reference solutions for block retrieval in shipyard stockyards"
+  authors:
+    - family-names: Han
+      given-names: Yeongchan
+      affiliation: "Department of Naval Architecture and Ocean Engineering, Seoul National University"
+    - family-names: Han
+      given-names: Seung Woo
+      affiliation: "Department of Naval Architecture and Ocean Engineering, Seoul National University"
+    - family-names: Woo
+      given-names: Jong Hun
+      affiliation: "Department of Naval Architecture and Ocean Engineering, Seoul National University"

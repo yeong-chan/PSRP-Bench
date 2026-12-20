@@ -1,0 +1,54 @@
+{
+ "file": "astar_runs.jsonl.gz",
+ "rows": 120,
+ "description": "A* at the unrestricted level, 300 s limit, on the 120 general-yard example instances (conditions Le2 and S1 of examples/general_yards).",
+ "machine": {
+  "cpu": "2 x Intel Xeon Silver 4510 (12 cores each, 2 hardware threads per core, up to 4.1 GHz)",
+  "memory": "125 GiB in two NUMA nodes",
+  "os": "Ubuntu 24.04.3 LTS",
+  "python": "CPython 3.13.5"
+ },
+ "runs": [
+  {
+   "started": "2026-12-06 17:47:10",
+   "n_tasks_started": 120,
+   "repeat": 1,
+   "layout": "physical",
+   "k": 4,
+   "pids_file": null,
+   "args": {
+    "set": "gen",
+    "grids": "Le2,S1",
+    "yors": "0.5,0.7",
+    "n": 30,
+    "pids_file": null,
+    "algos": "astar",
+    "tps": "inf",
+    "tr": "on",
+    "access": "last",
+    "M": 10000.0,
+    "max_time": 300.0,
+    "ref_run": false,
+    "checkpoints": "1,10,30,60,120,300",
+    "checkpoint_every": 0.0,
+    "repeat": 1,
+    "rerun_invalid": false,
+    "save_path": true,
+    "layout": "physical",
+    "cores": null,
+    "sockets": "0",
+    "per_socket": 4,
+    "max_concurrent": null,
+    "mem_nodes": null,
+    "admission": "auto",
+    "reserve_gb": 10.0,
+    "node_reserve_gb": 5.0,
+    "mem_gb": 12.0,
+    "min_free_gb": 10.0,
+    "emergency_gb": 5.0,
+    "allow_test": false
+   },
+   "command": "python -m psrp.runner --set gen --grids Le2,S1 --yors 0.5,0.7 --n 30 --algos astar --tps inf --tr on --access last --M 10000 --max_time 300 --checkpoints 1,10,30,60,120,300 --repeat 1 --save_path --layout physical --sockets 0 --per_socket 4 --admission auto --reserve_gb 10 --node_reserve_gb 5 --mem_gb 12 --min_free_gb 10 --emergency_gb 5 --out_dir runs/astar_runs"
+  }
+ ]
+}

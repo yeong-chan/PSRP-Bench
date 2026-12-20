@@ -1,0 +1,360 @@
+{
+ "dataset": "instances",
+ "schema_version": 1,
+ "created": "2026-10-02T21:05:20+09:00",
+ "generator": {
+  "module": "psrp.problem_generator.ProblemGenerator",
+  "block_sizes": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "target_sizes": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "weight": "obstacle = area × U(50, 100) t, target = 1 t",
+  "target_x": "0 … ⌊W/2⌋",
+  "trivial": "excluded",
+  "accept": {
+   "rule": "psrp.feasibility.classify ∈ {feasible_peel, feasible_search}",
+   "tp": 400,
+   "tr": true,
+   "ti": true,
+   "node_cap": 30000
+  },
+  "seed_scope": "random.seed once per grid and set; all YOR levels generated in the order 0.3, 0.5, 0.7"
+ },
+ "checks": {
+  "duplicate_layouts": 0
+ },
+ "revision": 2,
+ "history": [
+  {
+   "revision": 1,
+   "date": "2026-10-01",
+   "node_cap": 3000
+  },
+  {
+   "revision": 2,
+   "date": "2026-10-02",
+   "node_cap": 30000,
+   "note": "Certification cap raised from 3,000 to 30,000 expansions before any evaluation; seeds unchanged. Changed domains relative to revision 1: dev 20X10 YOR0.7 (2 new instances), test 15X10 YOR0.7 (3), test 20X10 YOR0.5 (1), test 20X10 YOR0.7 (439, renumbered because one more candidate was accepted in YOR0.5 of the same grid). The other 14 domains are unchanged."
+  }
+ ],
+ "label_cache": {
+  "path": "instances/_gen_stats/label_cache_cap30000.jsonl",
+  "entries": 1208,
+  "sha256": "d2fddaa14b0833cc07eecde2cc81767710393fcc75967bc24d4da1638d8b5ce0"
+ },
+ "sets": {
+  "dev": {
+   "n_per_yor": 100,
+   "grids": {
+    "10X10": {
+     "seed": 1001,
+     "per_yor": {
+      "YOR0.3": {
+       "sha256": "dec77d1067662b0149dab2019dc8e03e456676b56042e3b1cb85d0b48c429f22",
+       "accepted": {
+        "feasible_peel": 100
+       },
+       "rejected": {
+        "infeasible_step1": 3
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.5": {
+       "sha256": "b6919bf74d5ce563acbfab56e0ebe08238c1f82cc471abef12c1cafc32f77c08",
+       "accepted": {
+        "feasible_peel": 99,
+        "feasible_search": 1
+       },
+       "rejected": {
+        "infeasible_step1": 8
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.7": {
+       "sha256": "0d439d67c87da010445c7f2f6c96d69fdef5dc1ef63afbf9f4a3df72f22c6c83",
+       "accepted": {
+        "feasible_peel": 99,
+        "feasible_search": 1
+       },
+       "rejected": {
+        "infeasible_step1": 15,
+        "infeasible_step2": 1
+       },
+       "label_cache_hits": 1
+      }
+     }
+    },
+    "15X10": {
+     "seed": 1002,
+     "per_yor": {
+      "YOR0.3": {
+       "sha256": "ebf3340011c8707664f13d35fe89b1e44d26e3dae8a7751868be737c6c87491f",
+       "accepted": {
+        "feasible_peel": 99,
+        "feasible_search": 1
+       },
+       "rejected": {
+        "infeasible_step2": 1,
+        "infeasible_step1": 10
+       },
+       "label_cache_hits": 1
+      },
+      "YOR0.5": {
+       "sha256": "3469c7a730b5d1e1745dfb88d4251f4713170bd63e2e7f55f0ab718b45c17918",
+       "accepted": {
+        "feasible_peel": 95,
+        "feasible_search": 5
+       },
+       "rejected": {
+        "infeasible_step1": 18
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.7": {
+       "sha256": "4578ac46612dd93631917e12699bf8da1d389c2300c92b24d1d5dea5b574c797",
+       "accepted": {
+        "feasible_search": 8,
+        "feasible_peel": 92
+       },
+       "rejected": {
+        "infeasible_step1": 21,
+        "unknown": 1,
+        "infeasible_step2": 1
+       },
+       "label_cache_hits": 2
+      }
+     }
+    },
+    "20X10": {
+     "seed": 1003,
+     "per_yor": {
+      "YOR0.3": {
+       "sha256": "0107f181992491ba2a19e3b53fa9d26662d3aef2216dfc2c303a7fbaf43def3f",
+       "accepted": {
+        "feasible_peel": 100
+       },
+       "rejected": {
+        "infeasible_step1": 9
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.5": {
+       "sha256": "47851d9449ac3a5c8328f58573476692c4a80926b5097fd82084eeca02c1c21f",
+       "accepted": {
+        "feasible_peel": 91,
+        "feasible_search": 9
+       },
+       "rejected": {
+        "infeasible_step1": 13
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.7": {
+       "sha256": "28568022f6afe6bb6e1e2417497d0c13c522bc8ce2e13654f6f9621a8aae597b",
+       "accepted": {
+        "feasible_search": 13,
+        "feasible_peel": 87
+       },
+       "rejected": {
+        "infeasible_step1": 36,
+        "unknown": 3
+       },
+       "label_cache_hits": 5
+      }
+     }
+    }
+   }
+  },
+  "test": {
+   "n_per_yor": 1000,
+   "grids": {
+    "10X10": {
+     "seed": 2001,
+     "per_yor": {
+      "YOR0.3": {
+       "sha256": "736f962d08fba52dfa944c81db8f1053303d0c26e9c0ebf36520a3379903afc9",
+       "accepted": {
+        "feasible_peel": 999,
+        "feasible_search": 1
+       },
+       "rejected": {
+        "infeasible_step1": 45
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.5": {
+       "sha256": "9bfac5a748635af697f1959a036ae27f21216d99661b7fd7f1829355c7673663",
+       "accepted": {
+        "feasible_peel": 982,
+        "feasible_search": 18
+       },
+       "rejected": {
+        "infeasible_step1": 106
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.7": {
+       "sha256": "2d0feac90d3e394ed7dfba1297443093b7a4b0d6307f09dc1e13bff104b9578b",
+       "accepted": {
+        "feasible_peel": 982,
+        "feasible_search": 18
+       },
+       "rejected": {
+        "infeasible_step1": 128,
+        "infeasible_step2": 8,
+        "unknown": 1
+       },
+       "label_cache_hits": 9
+      }
+     }
+    },
+    "15X10": {
+     "seed": 2002,
+     "per_yor": {
+      "YOR0.3": {
+       "sha256": "6e296590696c2f8cf8a128f3c902be124f0f1e4145372353b1247b3cb5a57236",
+       "accepted": {
+        "feasible_peel": 998,
+        "feasible_search": 2
+       },
+       "rejected": {
+        "infeasible_step1": 89
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.5": {
+       "sha256": "d6b585a9962a37e71c73fe45ccf0f2432893b3687ef87f4e35ffa31a77b604bc",
+       "accepted": {
+        "feasible_peel": 956,
+        "feasible_search": 44
+       },
+       "rejected": {
+        "infeasible_step1": 166,
+        "infeasible_step2": 1
+       },
+       "label_cache_hits": 1
+      },
+      "YOR0.7": {
+       "sha256": "b9cfa5093b844b48dd1a38bdc63b260d9a2da300304f0356e2d9a481e72a1a64",
+       "accepted": {
+        "feasible_peel": 925,
+        "feasible_search": 75
+       },
+       "rejected": {
+        "infeasible_step2": 11,
+        "infeasible_step1": 233,
+        "unknown": 9
+       },
+       "label_cache_hits": 23
+      }
+     }
+    },
+    "20X10": {
+     "seed": 2003,
+     "per_yor": {
+      "YOR0.3": {
+       "sha256": "ad4daf20f49f2dfbc0481bc738d48136f18b6a89fbe97ff33fa50edc0aa33ebe",
+       "accepted": {
+        "feasible_peel": 991,
+        "feasible_search": 9
+       },
+       "rejected": {
+        "infeasible_step1": 136
+       },
+       "label_cache_hits": 0
+      },
+      "YOR0.5": {
+       "sha256": "e45585d7b6e5e683e29412ea142fcf7869825ca040d7aaa80c53abcb4ca602a5",
+       "accepted": {
+        "feasible_peel": 938,
+        "feasible_search": 62
+       },
+       "rejected": {
+        "infeasible_step1": 254,
+        "infeasible_step2": 3
+       },
+       "label_cache_hits": 4
+      },
+      "YOR0.7": {
+       "sha256": "2086d49467044ec8998d2163c6a7a566092dc441a93eb12e942aae9391a5c369",
+       "accepted": {
+        "feasible_peel": 886,
+        "feasible_search": 114
+       },
+       "rejected": {
+        "infeasible_step1": 312,
+        "unknown": 21,
+        "infeasible_step2": 14
+       },
+       "label_cache_hits": 1035
+      }
+     }
+    }
+   }
+  }
+ }
+}

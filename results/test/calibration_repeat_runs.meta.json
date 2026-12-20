@@ -1,0 +1,54 @@
+{
+ "file": "calibration_repeat_runs.jsonl.gz",
+ "rows": 90,
+ "description": "Timing calibration: three repetitions under the standard placement (rep 0-2).",
+ "machine": {
+  "cpu": "2 x Intel Xeon Silver 4510 (12 cores each, 2 hardware threads per core, up to 4.1 GHz)",
+  "memory": "125 GiB in two NUMA nodes",
+  "os": "Ubuntu 24.04.3 LTS",
+  "python": "CPython 3.13.5"
+ },
+ "runs": [
+  {
+   "started": "2026-11-10 01:05:12",
+   "n_tasks_started": 90,
+   "repeat": 3,
+   "layout": "physical",
+   "k": 4,
+   "pids_file": {
+    "path": "results/test/task_lists/calibration.json"
+   },
+   "args": {
+    "set": "test",
+    "grids": "10X10,15X10,20X10",
+    "yors": "0.3,0.5,0.7",
+    "n": null,
+    "pids_file": "results/test/task_lists/calibration.json",
+    "algos": "astar",
+    "tps": "inf",
+    "tr": "on",
+    "access": "last",
+    "M": 10000.0,
+    "max_time": 300.0,
+    "checkpoints": "1,10,30,60,120,300",
+    "checkpoint_every": 0.0,
+    "repeat": 3,
+    "rerun_invalid": true,
+    "save_path": true,
+    "layout": "physical",
+    "cores": "0-3",
+    "sockets": "0",
+    "per_socket": 4,
+    "max_concurrent": 4,
+    "admission": "on",
+    "reserve_gb": 10.0,
+    "node_reserve_gb": 5.0,
+    "mem_gb": 12.0,
+    "min_free_gb": 10.0,
+    "emergency_gb": 5.0,
+    "allow_test": true
+   },
+   "command": "python -m psrp.runner --set test --grids 10X10,15X10,20X10 --yors 0.3,0.5,0.7 --pids_file results/test/task_lists/calibration.json --algos astar --tps inf --tr on --access last --M 10000 --max_time 300 --checkpoints 1,10,30,60,120,300 --repeat 3 --rerun_invalid --save_path --layout physical --cores 0-3 --sockets 0 --per_socket 4 --max_concurrent 4 --admission on --reserve_gb 10 --node_reserve_gb 5 --mem_gb 12 --min_free_gb 10 --emergency_gb 5 --allow_test --out_dir runs/calibration_repeat_runs"
+  }
+ ]
+}

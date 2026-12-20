@@ -1,0 +1,35 @@
+{
+ "YOR0.3": {
+  "accepted": {
+   "feasible_peel": 991,
+   "feasible_search": 9
+  },
+  "rejected": {
+   "infeasible_step1": 136
+  },
+  "label_cache_hits": 0
+ },
+ "YOR0.5": {
+  "accepted": {
+   "feasible_peel": 938,
+   "feasible_search": 62
+  },
+  "rejected": {
+   "infeasible_step1": 254,
+   "infeasible_step2": 3
+  },
+  "label_cache_hits": 4
+ },
+ "YOR0.7": {
+  "accepted": {
+   "feasible_peel": 886,
+   "feasible_search": 114
+  },
+  "rejected": {
+   "infeasible_step1": 312,
+   "unknown": 21,
+   "infeasible_step2": 14
+  },
+  "label_cache_hits": 1035
+ }
+}

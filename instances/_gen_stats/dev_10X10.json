@@ -1,0 +1,32 @@
+{
+ "YOR0.3": {
+  "accepted": {
+   "feasible_peel": 100
+  },
+  "rejected": {
+   "infeasible_step1": 3
+  },
+  "label_cache_hits": 0
+ },
+ "YOR0.5": {
+  "accepted": {
+   "feasible_peel": 99,
+   "feasible_search": 1
+  },
+  "rejected": {
+   "infeasible_step1": 8
+  },
+  "label_cache_hits": 0
+ },
+ "YOR0.7": {
+  "accepted": {
+   "feasible_peel": 99,
+   "feasible_search": 1
+  },
+  "rejected": {
+   "infeasible_step1": 15,
+   "infeasible_step2": 1
+  },
+  "label_cache_hits": 1
+ }
+}

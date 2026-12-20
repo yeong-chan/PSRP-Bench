@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psrp-bench"
+version = "1.0.0"
+description = "Benchmark instances, reference solutions and solvers for the planar storage retrieval problem (PSRP) in shipyard stockyards"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-DATA"]
+authors = [{ name = "Yeongchan Han" }]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scipy>=1.11",
+]
+keywords = ["benchmark", "block retrieval", "shipyard", "stockyard", "A* search", "combinatorial optimization"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+test = ["statsmodels>=0.14"]
+images = ["pygame>=2.5"]
+
+[project.urls]
+Repository = "https://github.com/yeong-chan/PSRP-Bench"
+
+[tool.setuptools]
+packages = ["psrp"]

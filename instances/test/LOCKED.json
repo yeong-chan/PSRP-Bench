@@ -1,0 +1,38 @@
+{
+ "locked": true,
+ "created": "2026-10-02T21:05:20+09:00",
+ "revision": 2,
+ "sha256_by_grid_yor": {
+  "10X10": {
+   "YOR0.3": "736f962d08fba52dfa944c81db8f1053303d0c26e9c0ebf36520a3379903afc9",
+   "YOR0.5": "9bfac5a748635af697f1959a036ae27f21216d99661b7fd7f1829355c7673663",
+   "YOR0.7": "2d0feac90d3e394ed7dfba1297443093b7a4b0d6307f09dc1e13bff104b9578b"
+  },
+  "15X10": {
+   "YOR0.3": "6e296590696c2f8cf8a128f3c902be124f0f1e4145372353b1247b3cb5a57236",
+   "YOR0.5": "d6b585a9962a37e71c73fe45ccf0f2432893b3687ef87f4e35ffa31a77b604bc",
+   "YOR0.7": "b9cfa5093b844b48dd1a38bdc63b260d9a2da300304f0356e2d9a481e72a1a64"
+  },
+  "20X10": {
+   "YOR0.3": "ad4daf20f49f2dfbc0481bc738d48136f18b6a89fbe97ff33fa50edc0aa33ebe",
+   "YOR0.5": "e45585d7b6e5e683e29412ea142fcf7869825ca040d7aaa80c53abcb4ca602a5",
+   "YOR0.7": "2086d49467044ec8998d2163c6a7a566092dc441a93eb12e942aae9391a5c369"
+  }
+ },
+ "rules": [
+  "Do not use the test set for training, for choosing configurations or for tuning parameters.",
+  "Do not modify individual files; a corrected set is released as a whole under a different name.",
+  "Evaluate a method only after its configuration is fixed; record every evaluation of the set in evaluations and never edit earlier entries."
+ ],
+ "evaluation_performed": true,
+ "evaluations": [
+  {
+   "n": 1,
+   "access_rule": "last",
+   "started": "2026-11-02",
+   "status": "reference",
+   "results_released": true,
+   "reason": "Evaluation under the problem definition: the transporter starts at the exit and afterwards at the position where it last set a block down. The released results are from this evaluation."
+  }
+ ]
+}

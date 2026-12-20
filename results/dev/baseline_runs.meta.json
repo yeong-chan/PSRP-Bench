@@ -1,0 +1,99 @@
+{
+ "file": "baseline_runs.jsonl.gz",
+ "rows": 13500,
+ "description": "Baseline runs: every method at the unrestricted level on all instances, four methods at 600 t and at the restricted level on the first instances of each domain, and A* (with WA*(1.05) where A* fails) at the restricted level on the remaining instances.",
+ "machine": {
+  "cpu": "2 x Intel Xeon Silver 4510 (12 cores each, 2 hardware threads per core, up to 4.1 GHz)",
+  "memory": "125 GiB in two NUMA nodes",
+  "os": "Ubuntu 24.04.3 LTS",
+  "python": "CPython 3.13.5"
+ },
+ "runs": [
+  {
+   "started": "2026-12-06 23:24:28",
+   "n_tasks_started": 6300,
+   "repeat": 1,
+   "layout": "physical",
+   "k": 22,
+   "pids_file": {
+    "path": "results/dev/task_lists/all.json"
+   },
+   "args": {
+    "set": "dev",
+    "grids": "10X10,15X10,20X10",
+    "yors": "0.3,0.5,0.7",
+    "n": null,
+    "pids_file": "results/dev/task_lists/all.json",
+    "algos": "astar,wa_1.05,wa_1.2,wa_1.5,wa_2,gbfs,mbpr",
+    "tps": "inf",
+    "tr": "on",
+    "access": "last",
+    "M": 10000.0,
+    "max_time": 300.0,
+    "ref_run": false,
+    "checkpoints": "1,10,30,60,120,300",
+    "checkpoint_every": 0.0,
+    "repeat": 1,
+    "rerun_invalid": true,
+    "save_path": true,
+    "layout": "physical",
+    "cores": "0-10,12-22",
+    "sockets": "0,1",
+    "per_socket": 11,
+    "max_concurrent": 22,
+    "mem_nodes": null,
+    "admission": "off",
+    "reserve_gb": 10.0,
+    "node_reserve_gb": 5.0,
+    "mem_gb": 12.0,
+    "min_free_gb": 10.0,
+    "emergency_gb": 5.0,
+    "allow_test": false
+   },
+   "command": "python -m psrp.runner --set dev --grids 10X10,15X10,20X10 --yors 0.3,0.5,0.7 --pids_file results/dev/task_lists/all.json --algos astar,wa_1.05,wa_1.2,wa_1.5,wa_2,gbfs,mbpr --tps inf --tr on --access last --M 10000 --max_time 300 --checkpoints 1,10,30,60,120,300 --repeat 1 --rerun_invalid --save_path --layout physical --cores 0-10,12-22 --sockets 0,1 --per_socket 11 --max_concurrent 22 --admission off --reserve_gb 10 --node_reserve_gb 5 --mem_gb 12 --min_free_gb 10 --emergency_gb 5 --out_dir runs/baseline_runs"
+  },
+  {
+   "started": "2026-12-07 01:06:36",
+   "n_tasks_started": 4904,
+   "repeat": 1,
+   "layout": "physical",
+   "k": 22,
+   "pids_file": {
+    "path": "results/dev/task_lists/all.json"
+   },
+   "args": {
+    "set": "dev",
+    "grids": "10X10,15X10,20X10",
+    "yors": "0.3,0.5,0.7",
+    "n": 100,
+    "pids_file": "results/dev/task_lists/all.json",
+    "algos": "astar,wa_1.05,gbfs,mbpr",
+    "tps": "inf,600,400",
+    "tr": "on",
+    "access": "last",
+    "M": 10000.0,
+    "max_time": 300.0,
+    "ref_run": false,
+    "checkpoints": "1,10,30,60,120,300",
+    "checkpoint_every": 0.0,
+    "repeat": 1,
+    "rerun_invalid": true,
+    "save_path": true,
+    "layout": "physical",
+    "cores": "0-10,12-22",
+    "sockets": "0,1",
+    "per_socket": 11,
+    "max_concurrent": 22,
+    "mem_nodes": null,
+    "admission": "off",
+    "reserve_gb": 10.0,
+    "node_reserve_gb": 5.0,
+    "mem_gb": 12.0,
+    "min_free_gb": 10.0,
+    "emergency_gb": 5.0,
+    "allow_test": false
+   },
+   "command": "python -m psrp.runner --set dev --grids 10X10,15X10,20X10 --yors 0.3,0.5,0.7 --n 100 --pids_file results/dev/task_lists/all.json --algos astar,wa_1.05,gbfs,mbpr --tps inf,600,400 --tr on --access last --M 10000 --max_time 300 --checkpoints 1,10,30,60,120,300 --repeat 1 --rerun_invalid --save_path --layout physical --cores 0-10,12-22 --sockets 0,1 --per_socket 11 --max_concurrent 22 --admission off --reserve_gb 10 --node_reserve_gb 5 --mem_gb 12 --min_free_gb 10 --emergency_gb 5 --out_dir runs/baseline_runs"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "file": "h_residuals.jsonl.gz",
+ "rows": 27686,
+ "description": "Heuristic residuals h* - h along the A* plans at the unrestricted level, and root lower bounds of the instances A* left open at 300 s.",
+ "machine": {
+  "cpu": "2 x Intel Xeon Silver 4510 (12 cores each, 2 hardware threads per core, up to 4.1 GHz)",
+  "memory": "125 GiB in two NUMA nodes",
+  "os": "Ubuntu 24.04.3 LTS",
+  "python": "CPython 3.13.5"
+ },
+ "runs": [
+  {
+   "started": "2026-11-10 01:20:50",
+   "M": 10000.0,
+   "command": "python -m psrp.h_residuals --in results/test/baseline_runs.jsonl.gz --set test --allow_test --access last --algo astar --tps inf --jobs 4 --out runs/h_residuals/residuals.jsonl"
+  }
+ ]
+}

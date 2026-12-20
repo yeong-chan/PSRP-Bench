@@ -1,0 +1,54 @@
+{
+ "file": "weak_heuristic_runs.jsonl.gz",
+ "rows": 2000,
+ "description": "A* with the weak heuristics h_0 (astar_h0) and h = 0 (astar_zero), 60 s limit.",
+ "machine": {
+  "cpu": "2 x Intel Xeon Silver 4510 (12 cores each, 2 hardware threads per core, up to 4.1 GHz)",
+  "memory": "125 GiB in two NUMA nodes",
+  "os": "Ubuntu 24.04.3 LTS",
+  "python": "CPython 3.13.5"
+ },
+ "runs": [
+  {
+   "started": "2026-11-09 19:42:51",
+   "n_tasks_started": 2000,
+   "repeat": 1,
+   "layout": "physical",
+   "k": 4,
+   "pids_file": {
+    "path": "results/test/task_lists/weak_heuristics.json"
+   },
+   "args": {
+    "set": "test",
+    "grids": "10X10,15X10",
+    "yors": "0.3,0.5,0.7",
+    "n": null,
+    "pids_file": "results/test/task_lists/weak_heuristics.json",
+    "algos": "astar_h0,astar_zero",
+    "tps": "inf",
+    "tr": "on",
+    "access": "last",
+    "M": 10000.0,
+    "max_time": 60.0,
+    "checkpoints": "1,10,30,60",
+    "checkpoint_every": 0.0,
+    "repeat": 1,
+    "rerun_invalid": true,
+    "save_path": true,
+    "layout": "physical",
+    "cores": "0-3",
+    "sockets": "0",
+    "per_socket": 4,
+    "max_concurrent": 4,
+    "admission": "on",
+    "reserve_gb": 10.0,
+    "node_reserve_gb": 5.0,
+    "mem_gb": 12.0,
+    "min_free_gb": 10.0,
+    "emergency_gb": 5.0,
+    "allow_test": true
+   },
+   "command": "python -m psrp.runner --set test --grids 10X10,15X10 --yors 0.3,0.5,0.7 --pids_file results/test/task_lists/weak_heuristics.json --algos astar_h0,astar_zero --tps inf --tr on --access last --M 10000 --max_time 60 --checkpoints 1,10,30,60 --repeat 1 --rerun_invalid --save_path --layout physical --cores 0-3 --sockets 0 --per_socket 4 --max_concurrent 4 --admission on --reserve_gb 10 --node_reserve_gb 5 --mem_gb 12 --min_free_gb 10 --emergency_gb 5 --allow_test --out_dir runs/weak_heuristic_runs"
+  }
+ ]
+}
