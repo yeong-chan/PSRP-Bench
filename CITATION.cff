@@ -18,7 +18,7 @@ keywords:
   - A* search
 preferred-citation:
   type: article
-  title: "A benchmark dataset with certified reference solutions for block retrieval in shipyard stockyards"
+  title: "A benchmark dataset with reference solutions for block retrieval in shipyard stockyards"
   authors:
     - family-names: Han
       given-names: Yeongchan

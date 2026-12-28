@@ -1,6 +1,6 @@
 # PSRP-Bench
 
-A benchmark dataset with certified reference solutions for block retrieval in shipyard stockyards.
+A benchmark dataset with reference solutions for block retrieval in shipyard stockyards.
 
 A target block must be brought to the exit side of a planar stockyard. The blocks that hem it in are relocated or
 temporarily retrieved by a transporter that carries one block at a time, can handle only blocks within its payload
